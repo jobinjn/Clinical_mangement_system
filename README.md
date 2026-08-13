@@ -2,6 +2,8 @@
 
 A full-stack Clinic Management System (CMS) designed for modern healthcare facilities. Built with a robust **Django REST Framework** backend API and an **Angular 14** enterprise frontend with custom glassmorphism styling and department dashboards.
 
+> 📖 **For non-technical stakeholders & project overview**: Check the comprehensive **[PROJECT_OVERVIEW.md](file:///d:/cms/PROJECT_OVERVIEW.md)** for user role walkthroughs, recent enhancements, and the future development roadmap.
+
 ---
 
 ## 📁 Repository Directory Structure
